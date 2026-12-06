@@ -1,23 +1,60 @@
 # Domino5+5
 
-Fives dominoes for two to four players. Windows and Linux builds.
+Fives dominoes for two to four players · Домино «пятёрки» для 2-4 игроков.
 
-## Download
+## Установка / Installation
 
-- **apt (Debian/Ubuntu/Mint):** see below
-- **Windows and Linux archives:** [Releases](https://github.com/hoxqot/domino55/releases)
-- **Game pages:** [itch.io](https://hoxqot.itch.io/domino55) · [GameJolt](https://gamejolt.com/games/domino55/1126247) · [IndieDB](https://www.indiedb.com/games/domino55)
+### Windows
 
-## Install from the apt repository
+Скачайте `domino5+5.exe` из [Releases](https://github.com/hoxqot/domino55/releases/latest), запустите и нажимайте «Далее» до «Готово».
+
+Download `domino5+5.exe` from Releases, run it and click Next through to Finish.
+
+### Ubuntu 24.04+, Linux Mint 22+, Debian 13+ (apt repository)
 
 ```bash
 curl -fsSL https://hoxqot.github.io/domino55/domino55-key.asc | sudo tee /usr/share/keyrings/domino55.asc >/dev/null
 echo "deb [signed-by=/usr/share/keyrings/domino55.asc] https://hoxqot.github.io/domino55/ ./" | sudo tee /etc/apt/sources.list.d/domino55.list
-sudo apt update && sudo apt install domino55
+sudo apt update
+sudo apt install domino55
 domino55
 ```
 
-Requires Ubuntu 24.04+, Linux Mint 22+ or Debian 13+.
+Если не хотите добавлять ключ, замените вторую строку на
+`echo "deb [trusted=yes] https://hoxqot.github.io/domino55/ ./" | sudo tee /etc/apt/sources.list.d/domino55.list`
+— apt будет предупреждать, что репозиторий не подписан.
+
+### Debian / Ubuntu / Mint (файл .deb)
+
+Скачайте `domino55_1.4a-1_amd64.deb` из Releases и поставьте локально:
+
+```bash
+sudo apt install ./domino55_1.4a-1_amd64.deb
+domino55
+```
+
+### Linux (архив)
+
+```bash
+mkdir -p ~/Downloads/domino5plus5
+tar -xzf domino5plus5-linux.tar.gz -C ~/Downloads/domino5plus5
+cd ~/Downloads/domino5plus5
+bash install.sh
+```
+
+Игра встанет в `~/DOMINO`, появится ярлык на рабочем столе и пункт в меню.
+
+### Удаление / Uninstall
+
+```bash
+sudo apt remove domino55                     # пакет из репозитория или .deb
+bash ~/DOMINO/install.sh --uninstall         # если ставили из архива
+```
+
+## Download
+
+- [Releases](https://github.com/hoxqot/domino55/releases) — Windows installer, `.deb`, Linux archive
+- [itch.io](https://hoxqot.itch.io/domino55) · [GameJolt](https://gamejolt.com/games/domino55/1126247) · [IndieDB](https://www.indiedb.com/games/domino55)
 
 ---
 
@@ -56,6 +93,8 @@ bash
 
 
 bash install.sh --uninstall
+
+---
 
 ---
 
