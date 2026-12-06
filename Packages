@@ -1,0 +1,23 @@
+Package: domino55
+Version: 1.4a-1
+Architecture: amd64
+Maintainer: Alexey Kondrashov <hoxqot@users.noreply.github.com>
+Installed-Size: 24500
+Depends: libc6 (>= 2.31), libx11-6, libgl1, libxext6, libxrandr2, libxi6, libxcursor1, libxinerama1, libglib2.0-0 | libglib2.0-0t64, libasound2 | libasound2t64
+Filename: domino55_1.4a-1_amd64.deb
+Size: 24968042
+MD5sum: e243b9ee6a7fcb553d4aefcfc987d362
+SHA1: 0e46ebdc254344efbf3988680ed71622505f21b2
+SHA256: 4ec57d0c28285fe7768d519230a8c905ddf1e6b9a7fb229784180943dec184be
+Section: games
+Priority: optional
+Homepage: https://hoxqot.itch.io/domino55
+Description: Fives dominoes for two to four players
+ Domino5+5 is a domino game where points come from fives: you score
+ whenever the open ends add up to a multiple of five, and a double on
+ an end counts twice.
+ .
+ The spinner is a house, a double starts a combo, and the first round
+ always opens with 2-3. Play with two, three or four players against
+ robots at levels 0-6, locally with friends, or online by room code.
+

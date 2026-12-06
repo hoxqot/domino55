@@ -1,0 +1,37 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 06 Dec 2026 05:46:42 +0000
+Label: Domino5+5
+Origin: Domino5+5
+Suite: stable
+MD5Sum:
+ 587a325d4b0520069c3d9316cb82c09f             1012 Packages
+ d2f3c44971f9e5d9b4a45fbdafbfaebd              659 Packages.gz
+ eb8e029fd8dc6af2d67cf6f639c5fcc3              142 Release
+SHA1:
+ 26899b26e9b84f2a7e96047d711f45d8d6eea49f             1012 Packages
+ c9ea6a52909d74494b3d7477165536ab184a37d5              659 Packages.gz
+ 28811cc38843233fbd30bbeef44456bd4e01a597              142 Release
+SHA256:
+ 14fd17853abfb5b7e14ac078aca71693add3e63bee9d861b8745bcdd6b419f85             1012 Packages
+ 6102f8764cb71150ef06b57152c37d4a96e8769d03e22987a79b9365bad96171              659 Packages.gz
+ b984e5b5a6fdc08741188c81936d64cb7ae59102ba2d70ebc45d03d77bf331af              142 Release
+SHA512:
+ 04a719100fe8f44ee70cefd9b6c32336c03bc60dc72432b13430059ed7ac75f74260d805287b7528374c15913e99f8b0b57fbaa72dc031a2e9b773089b35d0cb             1012 Packages
+ 04bc9ee456214889bc3b3218cb1f52a449a28a37c35b7059e0867e9d93dd7bd3b707e2bf2c08f38ad88f48178716f05555e668cbcb808184b42a08816c5cbfb3              659 Packages.gz
+ ed8b0d2e1b661b4b320f318fe20fcf29ccb6613190756a505a89cb759e699b191b4e3fb910b87faa021ae9937303bb6cc0cbfc5ffc50f88ad82dceecd199e694              142 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQEzBAEBCgAdFiEEiLfg1TdU64oUqcBli/NWiWa9Ge8FAmsU9sIACgkQi/NWiWa9
+Ge9bPgf/Zn91iat7SNbh+osO6T3Trfq1R0GImVy2+JmOrHVHh5iJZV4DSjKvHIfL
+dgeweXDs+zIjpCoBeuAaNsqwIpCtxs295Yk1qWfUwfJWdQjTSIQzwgA4lEeEiVeN
+EMw5HNShNU8XGVk+57f5dvZ/zJbwWSXN2qoHV9AxSPhmsgACxgO9yiekKZLCToG1
+rUMquC2UfC6E1RvvgoEKwOKUuu+E0ac9LJlgoyxIb1zzcqYmMWS4oJSHR0TyOuTO
+ZMhiZAZ6SiWw7Y+ynrvpbRgDx/jlqFHJQ67QoTOgAWq0uKo76p3W0DBbCf+fYYww
+5jktjqEovB3e4Jajf6qLP4icIQw0Zg==
+=KsUi
+-----END PGP SIGNATURE-----
