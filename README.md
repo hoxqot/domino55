@@ -2,15 +2,17 @@
 
 Fives dominoes for two to four players · Домино «пятёрки» для 2-4 игроков.
 
-## Установка / Installation
+## Installation / Установка
 
 ### Windows
 
-Скачайте `domino5+5.exe` из [Releases](https://github.com/hoxqot/domino55/releases/latest), запустите и нажимайте «Далее» до «Готово».
+Download `domino5+5.exe` from [Releases](https://github.com/hoxqot/domino55/releases/latest), run the installer and click Next through to Finish.
 
-Download `domino5+5.exe` from Releases, run it and click Next through to Finish.
+Скачайте `domino5+5.exe` из [Releases](https://github.com/hoxqot/domino55/releases/latest), запустите установщик и нажимайте «Далее» до «Готово».
 
-### Ubuntu 24.04+, Linux Mint 22+, Debian 13+ (apt repository)
+### Ubuntu 24.04+, Linux Mint 22+, Debian 13+ — apt repository / apt-репозиторий
+
+Add the key and the source, then install:
 
 ```bash
 curl -fsSL https://hoxqot.github.io/domino55/domino55-key.asc | sudo tee /usr/share/keyrings/domino55.asc >/dev/null
@@ -20,21 +22,22 @@ sudo apt install domino55
 domino55
 ```
 
-Если не хотите добавлять ключ, замените вторую строку на
-`echo "deb [trusted=yes] https://hoxqot.github.io/domino55/ ./" | sudo tee /etc/apt/sources.list.d/domino55.list`
-— apt будет предупреждать, что репозиторий не подписан.
+If you do not want to add the key, replace `signed-by=/usr/share/keyrings/domino55.asc` with `trusted=yes` — apt will warn that the repository is not signed.
 
-### Debian / Ubuntu / Mint (файл .deb)
+Добавьте ключ и репозиторий, затем установите — команды выше. Если не хотите добавлять ключ, замените `signed-by=/usr/share/keyrings/domino55.asc` на `trusted=yes` — apt будет предупреждать, что репозиторий не подписан.
 
-Нужен Ubuntu 24.04+, Mint 22+ или Debian 13+ (пакет собран под glibc 2.38).
-Скачайте `domino55_1.4a-1_amd64.deb` из Releases и поставьте локально:
+### Debian / Ubuntu / Mint — .deb package / пакет .deb
+
+Requires Ubuntu 24.04+, Linux Mint 22+ or Debian 13+ (the package is built against glibc 2.38). Download `domino55_1.4a-1_amd64.deb` from [Releases](https://github.com/hoxqot/domino55/releases/latest):
 
 ```bash
 sudo apt install ./domino55_1.4a-1_amd64.deb
 domino55
 ```
 
-### Linux (архив)
+Нужен Ubuntu 24.04+, Linux Mint 22+ или Debian 13+ (пакет собран под glibc 2.38). Скачайте `domino55_1.4a-1_amd64.deb` из [Releases](https://github.com/hoxqot/domino55/releases/latest) и поставьте локально — команды те же.
+
+### Linux — archive / архив
 
 ```bash
 mkdir -p ~/Downloads/domino5plus5
@@ -43,18 +46,20 @@ cd ~/Downloads/domino5plus5
 bash install.sh
 ```
 
+The game goes into `~/DOMINO`, with a desktop shortcut and a menu entry.
+
 Игра встанет в `~/DOMINO`, появится ярлык на рабочем столе и пункт в меню.
 
-### Удаление / Uninstall
+### Uninstall / Удаление
 
-Пакет из репозитория или `.deb`:
+Package (.deb or repository) / пакет (`.deb` или репозиторий):
 
 ```bash
 sudo apt remove domino55
-rm -rf ~/.local/share/domino55    # настройки и логи (необязательно)
+rm -rf ~/.local/share/domino55    # settings and logs, optional / настройки и логи, необязательно
 ```
 
-Установка из архива — из распакованной папки (там лежит `install.sh`):
+Archive install / установка из архива — run from the unpacked folder / из распакованной папки:
 
 ```bash
 cd ~/Downloads/domino5plus5 && bash install.sh --uninstall
@@ -102,6 +107,8 @@ bash
 
 
 bash install.sh --uninstall
+
+---
 
 ---
 
