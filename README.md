@@ -72,6 +72,8 @@ cd ~/Downloads/domino5plus5 && bash install.sh --uninstall
 
 ---
 
+---
+
 ## English
 
 Domino5+5 — fives dominoes for two to four players
@@ -88,29 +90,6 @@ The first round opens with 2-3. That is the only tile you can start the very fir
 A round ends when someone plays their last tile or when the table is blocked — that is a fish, and the smaller hand wins. If the hands are equal it is balls, and nobody scores. Games go to 71 points; the round-end bonus is rounded up, so 11 pips become 3 points. There are a couple of smaller house rules too: a redeal if a hand holds five or more doubles, and an x-5 tile will not go onto the 5-5 double while a normal 5 is open.
 
 You can play with two, three or four players — everyone for themselves, or, at four, as fixed pairs (South–North against West–East) with a team score. Robots can take any seat at levels 0–6, from random play up to a full minimax search. Online you can host a room through the built-in broker, join by code, or simply watch. The interface is in Russian and English, and the full rules are built in.
-
-Installation
-Windows — run the installer and click Next through to Finish.
-
-Linux — unpack the archive and run the installer:
-
-bash
-
-
-mkdir -p ~/Downloads/domino5plus5
-tar -xzf domino5plus5-linux.tar.gz -C ~/Downloads/domino5plus5
-cd ~/Downloads/domino5plus5
-bash install.sh
-The game goes into ~/DOMINO, with a desktop shortcut and a menu entry. To remove it:
-
-bash
-
-
-bash install.sh --uninstall
-
----
-
----
 
 ---
 
@@ -130,22 +109,3 @@ Domino5+5 — домино, в котором очки приносят пятё
 Раунд заканчивается, когда кто-то выложил последнюю кость или когда стол заперт — это рыба, и побеждает меньшая рука. Если руки равны — яйца, очки не получает никто. Партия идёт до 71 очка, награда за раунд округляется вверх: 11 пипсов превращаются в 3 очка. Есть и мелкие домашние правила: пересдача, если в руке пять и больше дублей, и кость x-5 не идёт на дубль 5-5, пока открыт обычный конец 5.
 
 Играть можно вдвоём, втроём или вчетвером — каждый за себя, а на четверых парами (Юг–Север против Запад–Восток) с командным счётом. Робота можно посадить на любое место, уровни 0–6: от случайного хода до полного минимакса. Онлайн — своя комната через встроенный брокер, подключение по коду или режим наблюдателя. Интерфейс на русском и английском, полные правила встроены.
-
-Установка
-Windows — запустить установщик и нажимать «Далее» до «Готово».
-
-Linux — распаковать архив и запустить установщик:
-
-bash
-
-
-mkdir -p ~/Downloads/domino5plus5
-tar -xzf domino5plus5-linux.tar.gz -C ~/Downloads/domino5plus5
-cd ~/Downloads/domino5plus5
-bash install.sh
-Игра встанет в ~/DOMINO, появится ярлык на рабочем столе и пункт в меню. Удаление:
-
-bash
-
-
-bash install.sh --uninstall
