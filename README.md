@@ -26,6 +26,7 @@ domino55
 
 ### Debian / Ubuntu / Mint (файл .deb)
 
+Нужен Ubuntu 24.04+, Mint 22+ или Debian 13+ (пакет собран под glibc 2.38).
 Скачайте `domino55_1.4a-1_amd64.deb` из Releases и поставьте локально:
 
 ```bash
@@ -46,9 +47,17 @@ bash install.sh
 
 ### Удаление / Uninstall
 
+Пакет из репозитория или `.deb`:
+
 ```bash
-sudo apt remove domino55                     # пакет из репозитория или .deb
-bash ~/DOMINO/install.sh --uninstall         # если ставили из архива
+sudo apt remove domino55
+rm -rf ~/.local/share/domino55    # настройки и логи (необязательно)
+```
+
+Установка из архива — из распакованной папки (там лежит `install.sh`):
+
+```bash
+cd ~/Downloads/domino5plus5 && bash install.sh --uninstall
 ```
 
 ## Download
